@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Allwin Textiles</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .spool-card {
+            background: #FFF;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            text-align: center;
+        }
+
+        .spool-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .spool-img-container {
+            height: 250px;
+            background-color: #f9f9f9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .spool-info {
+            padding: 20px;
+        }
+
+        .spool-info h3 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        .spool-info p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="container navbar">
+            <div class="logo">ALLWIN TEXTILES</div>
+            <div class="hamburger" id="hamburger"><span>&#9776;</span></div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="tel:+916380701471" class="btn" style="padding: 8px 20px; font-size: 0.9rem;">Call Now</a>
+                </li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="section-padding parallax-window"
+        style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets/machinery.jpg'); color: white; text-align: center; padding: 60px 0;">
+        <div class="container">
+            <h1>Our Products</h1>
+            <p>High-Quality Wooden Spools & Infrastructure</p>
+        </div>
+    </section>
+
+    <!-- Wooden Spools Section -->
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Wooden Spools Size Usage</h2>
+            <p
+                style="text-align: center; margin-bottom: 50px; max-width: 700px; margin-left: auto; margin-right: auto;">
+                We manufacture premium wooden spools in various sizes to suit different powerloom and textile
+                requirements.
+            </p>
+
+            <div class="product-grid">
+                <!-- 6 Inch -->
+                <div class="spool-card">
+                    <div class="spool-img-container">
+                        <img src="assets/6-inch-spool.jpg" alt="6-Inch Spool" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="spool-info">
+                        <h3>6-Inch Spool</h3>
+                        <p>Ideal for specific high-speed winding applications.</p>
+                    </div>
+                </div>
+
+                <!-- 7 Inch -->
+                <div class="spool-card">
+                    <div class="spool-img-container">
+                        <img src="assets/7-inch-spool.jpg" alt="7-Inch Spool" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="spool-info">
+                        <h3>7-Inch Spool</h3>
+                        <p>Standard size for versatile textile usage.</p>
+                    </div>
+                </div>
+
+                <!-- 8 Inch -->
+                <div class="spool-card">
+                    <div class="spool-img-container">
+                        <img src="assets/8-inch-spool.jpg" alt="8-Inch Spool" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="spool-info">
+                        <h3>8-Inch Spool</h3>
+                        <p>Heavy-duty spool for larger yarn capacity.</p>
+                    </div>
+                </div>
+
+                <!-- 10 Inch -->
+                <div class="spool-card">
+                    <div class="spool-img-container" style="overflow: hidden;">
+                        <img src="assets/10-inch-spool.jpg" alt="10-Inch Spool" style="width: 100%; height: 100%; object-fit: cover; transform: scale(0.99);">
+                    </div>
+                    <div class="spool-info">
+                        <h3>10-Inch Spool</h3>
+                        <p>Maximum capacity for industrial powerlooms.</p>
+                    </div>
+                </div>
+
+                <!-- 8*10 Inch -->
+                <div class="spool-card">
+                    <div class="spool-img-container">
+                        <img src="assets/8x10-inch-spool.jpg" alt="8*10 Inch Spool" style="width: 100%; height: 100%; object-fit: cover;">
+                    </div>
+                    <div class="spool-info">
+                        <h3>8*10 Inch Spool</h3>
+                        <p>Custom sized spool for specialized industrial needs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Powerloom Infrastructure -->
+    <section class="section-padding" style="background-color: var(--bg-white);">
+        <div class="container">
+            <h2 class="section-title" style="text-align: center;">Powerloom Infrastructure</h2>
+            <p style="text-align: center; margin-bottom: 50px;">State-of-the-art machinery ensuring precision and
+                quality.</p>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <h3 style="color: var(--secondary-color);">Our Machinery</h3>
+                    <p>We utilize advanced powerloom machinery to ensure that every wooden bobbin we produce interacts
+                        perfectly with the yarn and the loom. Our infrastructure allows for high-precision
+                        manufacturing, ensuring consistent quality across bulk orders.</p>
+                    <ul style="margin-top: 20px; list-style: disc; padding-left: 20px;">
+                        <li>Precision Winding Machines</li>
+                        <li>High-Speed Powerlooms</li>
+                        <li>Quality Testing Units</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="assets/machinery.jpg" alt="Our Industrial Machinery" style="width: 100%; height: 350px; object-fit: cover; border-radius: 15px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section style="background-color: var(--primary-color); padding: 50px 0; text-align: center; color: white;">
+        <div class="container">
+            <h2 style="margin-bottom: 20px;">For Bulk Inquiries</h2>
+            <a href="contact.html" class="btn"
+                style="background-color: var(--accent-color); color: var(--text-main);">Contact Us Now</a>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/916380701471" class="whatsapp-float" target="_blank">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="30"
+            height="30">
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4 style="font-size: 1.5rem; color: var(--accent-color);">ALLWIN TEXTILES</h4>
+                <p>Quality Wooden Spools & Interior Needs.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <ul>
+                    <li><strong>Phone:</strong> +91 6380701471</li>
+                    <li><strong>Address:</strong> Rajagoundapalayam, Tiruchengode, Tamilnadu - 637211</li>
+                </ul>
+            </div>
+        </div>
+        <div class="container copyright">
+            <p>&copy; 2024 Allwin Textiles. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
